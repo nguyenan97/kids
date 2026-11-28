@@ -104,5 +104,13 @@ window.CHANNEL_VIDEOS = [
   "letter": "",
   "title": "ABC Song for Kids | D E F G, Duck, Egg, Fish and Gift",
   "publish_at": "2000-01-01T00:00:00+00:00"
+ },
+ {
+  "key": "q98WutQh5dM",
+  "youtube_id": "q98WutQh5dM",
+  "type": "short",
+  "letter": "",
+  "title": "Big, Bigger, Biggest | Learn 3 Comparatives for Kids",
+  "publish_at": "2000-01-01T00:00:00+00:00"
  }
 ];
