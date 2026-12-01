@@ -112,5 +112,13 @@ window.CHANNEL_VIDEOS = [
   "letter": "",
   "title": "Big, Bigger, Biggest | Learn 3 Comparatives for Kids",
   "publish_at": "2000-01-01T00:00:00+00:00"
+ },
+ {
+  "key": "n7YHTULQlCU",
+  "youtube_id": "n7YHTULQlCU",
+  "type": "short",
+  "letter": "",
+  "title": "Thời tiết tiếng Anh cho bé | Weather: Sunny, Rainy, Windy",
+  "publish_at": "2000-01-01T00:00:00+00:00"
  }
 ];
