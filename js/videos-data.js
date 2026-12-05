@@ -152,5 +152,13 @@ window.CHANNEL_VIDEOS = [
   "letter": "",
   "title": "5 Colors in English | Red, Blue, Yellow, Green, Pink",
   "publish_at": "2000-01-01T00:00:00+00:00"
+ },
+ {
+  "key": "wT7al07lQNw",
+  "youtube_id": "wT7al07lQNw",
+  "type": "long",
+  "letter": "",
+  "title": "ABC Song A-Z | Uppercase and Lowercase Letters",
+  "publish_at": "2000-01-01T00:00:00+00:00"
  }
 ];
