@@ -184,5 +184,13 @@ window.CHANNEL_VIDEOS = [
   "letter": "",
   "title": "Fun Christmas Dance! 🎅 Santa & Friends Wobbly Tree",
   "publish_at": "2000-01-01T00:00:00+00:00"
+ },
+ {
+  "key": "mO-5G65XT7o",
+  "youtube_id": "mO-5G65XT7o",
+  "type": "long",
+  "letter": "",
+  "title": "What's Missing? Christmas Game for Kids | Find the Missing Picture | English Quiz",
+  "publish_at": "2026-12-15T18:42:16-08:00"
  }
 ];
