@@ -192,5 +192,13 @@ window.CHANNEL_VIDEOS = [
   "letter": "",
   "title": "What's Missing? Christmas Game for Kids | Find the Missing Picture | English Quiz",
   "publish_at": "2026-12-15T18:42:16-08:00"
+ },
+ {
+  "key": "8iLgKIshn1Q",
+  "youtube_id": "8iLgKIshn1Q",
+  "type": "long",
+  "letter": "",
+  "title": "Can You Guess the Missing Shape? | Learn 10 Shapes in English",
+  "publish_at": "2000-01-01T00:00:00+00:00"
  }
 ];
