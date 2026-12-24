@@ -216,5 +216,13 @@ window.CHANNEL_VIDEOS = [
   "letter": "",
   "title": "Sneaky Toby Took It! Can You Catch Him? | English Game for Kids #shorts",
   "publish_at": "2000-01-01T00:00:00+00:00"
+ },
+ {
+  "key": "wwPkLzYrZWU",
+  "youtube_id": "wwPkLzYrZWU",
+  "type": "short",
+  "letter": "",
+  "title": "Roll, O, Roll! 🍊🦉🐙 Letter O Turns Into... | ABC for Kids #shorts",
+  "publish_at": "2026-12-24T04:00:32-08:00"
  }
 ];
